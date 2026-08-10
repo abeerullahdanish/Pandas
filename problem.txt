@@ -1,0 +1,12 @@
+1- colmuns rowns kitnay ha 
+2- what type of ?
+3- missing data ?
+
+info()
+
+method
+1- number of rows and columns 
+2- columns name 
+3- int 64 floast 64 obkects 
+4- non null counts 
+5- memory usegar of data
